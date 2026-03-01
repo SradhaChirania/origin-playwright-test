@@ -27,12 +27,13 @@ The tests can run **locally** or inside **Docker** for CI/CD environments.
 └─ README.md
 
 ## Prerequisites
-
 - Node.js 20+
 - npm 9+
-- (Optional) Browsers installed via Playwright:  
-  ```bash
-  npx playwright install
+
+# Steps to run locally
+- Clone the repo
+# to install dependencies
+- npm install
 
 
   | Variable       | Description                                 | Default       |
