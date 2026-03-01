@@ -30,9 +30,9 @@ The tests can run **locally** or inside **Docker** for CI/CD environments.
 - Node.js 20+
 - npm 9+
 
-# Steps to run locally
+## Steps to run locally
 - Clone the repo
-# to install dependencies
+## to install dependencies
 - npm install
 
 
@@ -41,20 +41,20 @@ The tests can run **locally** or inside **Docker** for CI/CD environments.
 | `HEADLESS`     | Run tests in headless mode (`true`/`false`) | `true`        |
 | `DOWNLOAD_DIR` | Directory to save downloaded PDFs           | `./downloads` |
 
-Running Tests Locally
-# Headless (default)
+## Running Tests Locally
+### Headless (default)
 npx playwright test
 
-# Headed (browser visible)
+### Headed (browser visible)
 HEADLESS=false npx playwright test
 
-# Running Tests in Docker
-# Build the Docker Image
+## Running Tests in Docker
+### Build the Docker Image
 
 docker build -t playwright-test .
 
-# Run the Tests in Docker
+### Run the Tests in Docker
 docker run  -v $(pwd)/downloads:/app/downloads -v $(pwd)/reports:/app/playwright-report playwright-test
 
-# Accessing the HTML Report
+## Accessing the HTML Report
 npx playwright show-report
