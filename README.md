@@ -32,7 +32,7 @@ The tests can run **locally** or inside **Docker** for CI/CD environments.
 
 ## Steps to run locally
 - Clone the repo
-## to install dependencies
+### to install dependencies
 - npm install
 
 
